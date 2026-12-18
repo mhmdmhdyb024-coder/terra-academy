@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>آکادمی تِرا | ماجراجویی علوم نهم</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#080d22;--panel:#121e40;--panel2:#1a2a52;--line:#ffffff20;--cyan:#62e8f5;--gold:#ffd36e;--pink:#ff80c0;--green:#79efb0;--muted:#c0cce6}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 12% 8%,#263d78 0,transparent 28%),radial-gradient(circle at 90% 25%,#49265c 0,transparent 25%),linear-gradient(145deg,#080d22,#111b3c 60%,#21153c);color:#f7f9ff;font-family:Vazirmatn,Tahoma,sans-serif;min-height:100vh}button{font-family:inherit;cursor:pointer}header{position:sticky;top:0;z-index:20;background:#080e25e8;backdrop-filter:blur(16px);border-bottom:1px solid var(--line);padding:10px 4%;display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-weight:900;color:var(--cyan)}.hud{display:flex;gap:8px;flex-wrap:wrap}.chip{padding:7px 11px;background:#ffffff12;border:1px solid var(--line);border-radius:20px;font-size:.82rem}.chip b{color:var(--gold)}main{width:min(1120px,93%);margin:auto}.screen{display:none;animation:enter .35s ease}.screen.active{display:block}@keyframes enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}@keyframes float{50%{transform:translateY(-12px)}}@keyframes shine{50%{filter:drop-shadow(0 0 15px #62e8f5)}}@keyframes twinkle{50%{opacity:.35}}.hero{min-height:82vh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:25px;padding:45px 0}.tag{display:inline-block;color:var(--cyan);background:#62e8f51b;border:1px solid #62e8f544;padding:7px 13px;border-radius:30px;font-size:.85rem}h1{font-size:clamp(2.4rem,5vw,4.7rem);line-height:1.25;margin:18px 0}h1 em{font-style:normal;color:var(--gold)}.lead{color:var(--muted);line-height:2;font-size:1.08rem}.btn{border:0;border-radius:15px;padding:12px 19px;background:linear-gradient(100deg,#5ee5ef,#a1a1ff);color:#081128;font-weight:900;font-size:.96rem;box-shadow:0 7px 24px #62e8f533;transition:.2s}.btn:hover{transform:translateY(-3px);filter:brightness(1.08)}.btn.alt{background:#ffffff12;border:1px solid var(--line);color:white;box-shadow:none}.btn.pink{background:linear-gradient(100deg,#ff80c0,#ffb17a)}.btn:disabled{opacity:.4;cursor:not-allowed;transform:none}.art{height:390px;display:grid;place-items:center;position:relative}.globe{width:280px;height:280px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#8ce2b0,#277f91 48%,#17285a 75%);box-shadow:inset -28px -25px 55px #06102c,0 0 70px #62e8f566;position:relative;animation:float 5s infinite}.globe:before{content:"";position:absolute;inset:30% -5%;height:28%;background:#c57c56;border-block:8px solid #f5bc79;transform:rotate(-20deg);border-radius:30%}.orbit{position:absolute;width:390px;height:130px;border:2px solid #ffffff55;border-radius:50%;transform:rotate(-25deg)}.robot{position:absolute;bottom:10px;left:8%;font-size:4.5rem;animation:float 3s infinite}.panel{background:linear-gradient(145deg,#17264cdd,#101936ee);border:1px solid var(--line);border-radius:25px;padding:clamp(18px,4vw,30px);box-shadow:0 20px 55px #0004}.center{text-align:center}.muted{color:var(--muted);line-height:1.95}.section-head{text-align:center;margin:30px 0 20px}.section-head small{color:var(--pink);font-weight:800}.section-head h2{font-size:clamp(1.7rem,4vw,2.5rem);margin:7px}.bar{height:9px;border-radius:10px;background:#ffffff18;overflow:hidden}.bar span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--pink));transition:.4s}.mapgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.mission{background:#ffffff0b;border:1px solid var(--line);border-radius:21px;padding:18px;min-height:180px}.mission.locked{opacity:.4;filter:grayscale(.8)}.mission .ico{font-size:2.4rem}.mission h3{color:var(--cyan);margin:5px 0}.mission p{font-size:.9rem;line-height:1.8;color:var(--muted)}.mission button{width:100%}.stagebar{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:15px}.stagepill{padding:7px 12px;border-radius:20px;background:#ffffff0d;color:var(--muted);font-size:.84rem;border:1px solid var(--line)}.stagepill.active{background:#62e8f51b;color:var(--cyan);border-color:#62e8f588}.stagepill.done{color:var(--green)}.mission-intro{display:flex;align-items:center;gap:15px;margin-bottom:18px}.bigico{font-size:3rem;animation:float 3s infinite}.mission-intro h2{margin:0}.mission-intro p{color:var(--muted);margin:4px 0}.workarea{background:#0b1532;border:1px solid var(--line);border-radius:20px;padding:18px;margin:15px 0}.workarea h3{margin-top:0;color:var(--gold)}.choices{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:15px 0}.choice{background:#ffffff0c;color:white;border:1px solid var(--line);border-radius:14px;padding:13px;text-align:right;font-size:.95rem;line-height:1.7}.choice:hover{border-color:var(--cyan);background:#62e8f51b}.choice.selected{border-color:var(--cyan);background:#62e8f522}.choice.good{border-color:var(--green);background:#79efb022}.choice.bad{border-color:var(--pink);background:#ff80c022}.feedback{min-height:30px;color:var(--gold);font-weight:700;line-height:1.8;margin:10px 0}.teacher{display:flex;gap:14px;align-items:flex-start;background:#62e8f50d;border:1px solid #62e8f544;border-radius:18px;padding:16px;margin:14px 0}.teacher .face{font-size:2.7rem}.teacher p{margin:4px 0;color:#e3edff;line-height:2}.lesson-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.lesson-card{background:#ffffff0a;border:1px solid var(--line);border-radius:16px;padding:15px}.lesson-card h4{color:var(--cyan);margin:0 0 6px}.lesson-card p{color:var(--muted);line-height:1.9;margin:0}.experiment{background:linear-gradient(145deg,#0d1937,#14274a);border:1px solid #ffffff22;border-radius:20px;padding:17px;margin:15px 0}.experiment h3{color:var(--gold);margin:0 0 8px}.controls{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:12px 0}.small{padding:9px 13px;font-size:.85rem}.earthcut{height:210px;position:relative;overflow:hidden;border-radius:17px;background:linear-gradient(#1b3159 0 66%,#e88c51 66%)}.magma{position:absolute;bottom:0;height:35px;background:linear-gradient(90deg,#ff684f,#ffc05e,#ff684f);width:100%;box-shadow:0 0 22px #ff875d}.slab{position:absolute;bottom:34px;width:50%;height:80px;background:linear-gradient(150deg,#b4d2a3,#477f8d);border:4px solid #e1edc9;transition:1s;z-index:2}.slab.left{right:50%;border-radius:12px 0 0 0}.slab.right{left:50%;border-radius:0 12px 0 0}.mountain{position:absolute;bottom:104px;left:calc(50% - 35px);font-size:3.3rem;opacity:0;transform:scale(.3);transition:.7s;z-index:3}.earthcut[data-mode="converge"] .left{transform:translateX(15px) skewY(-8deg)}.earthcut[data-mode="converge"] .right{transform:translateX(-15px) skewY(8deg)}.earthcut[data-mode="converge"] .mountain{opacity:1;transform:scale(1)}.earthcut[data-mode="diverge"] .left{transform:translateX(-27px)}.earthcut[data-mode="diverge"] .right{transform:translateX(27px)}.earthcut[data-mode="slide"] .left{transform:translateY(-12px) translateX(-8px)}.earthcut[data-mode="slide"] .right{transform:translateY(12px) translateX(8px)}.earthcut[data-mode="subduct"] .left{transform:translateX(15px) rotate(17deg)}.earthcut[data-mode="subduct"] .right{transform:translateX(-10px) translateY(28px) rotate(-8deg)}.explain{text-align:center;color:var(--muted);line-height:1.9;min-height:45px}.layers{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.layer{width:112px;height:112px;border-radius:50%;display:grid;place-items:center;text-align:center;font-weight:900;border:6px solid #ffffff28;box-shadow:inset -8px -8px 18px #0005}.layer small{display:block;font-size:.72rem;font-weight:500}.l1{background:linear-gradient(135deg,#83d6a5,#287e77)}.l2{background:linear-gradient(135deg,#ffbf69,#db684e)}.l3{background:linear-gradient(135deg,#ffe28c,#e58a38)}.quizq{font-size:1.15rem;font-weight:800;line-height:1.9}.quizresult{font-weight:800;color:var(--gold);min-height:28px}.foot{text-align:center;color:#8fa3ca;padding:35px 0}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#14254b;border:1px solid var(--cyan);padding:12px 18px;border-radius:14px;display:none;z-index:50}
+@media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center}.art{height:290px}.globe{width:220px;height:220px}.orbit{width:310px}.mapgrid{grid-template-columns:1fr}.lesson-grid{grid-template-columns:1fr}.choices{grid-template-columns:1fr}.mission-intro{align-items:flex-start}}
+
+
+/* دستیار کوچک تِرا */
+.terra-launcher{position:fixed;right:18px;bottom:18px;z-index:1100;border:1px solid #72e8ef;background:linear-gradient(135deg,#193b67,#17234a);color:#eaffff;border-radius:999px;padding:9px 14px 9px 9px;display:flex;align-items:center;gap:9px;box-shadow:0 8px 28px #0007;font-weight:800}
+.terra-launcher:hover{transform:translateY(-3px);box-shadow:0 12px 30px #62e8f566}
+.terra-mini{width:38px;height:38px;border-radius:14px;background:linear-gradient(145deg,#fff,#8ceaf0);position:relative;display:inline-block;box-shadow:inset -4px -4px 0 #3975a855;animation:miniBob 2.4s ease-in-out infinite}
+.terra-mini:before{content:"";position:absolute;left:8px;top:12px;width:5px;height:7px;border-radius:50%;background:#17284d;box-shadow:15px 0 #17284d}
+.terra-mini:after{content:"";position:absolute;left:14px;top:23px;width:10px;height:4px;border-bottom:2px solid #37618a;border-radius:50%}
+.terra-window{position:fixed;right:18px;bottom:82px;width:min(350px,calc(100vw - 24px));height:min(490px,calc(100vh - 115px));z-index:1099;display:none;flex-direction:column;overflow:hidden;border:1px solid #62e8f588;border-radius:22px;background:#101b39;box-shadow:0 18px 60px #0009;direction:rtl}
+.terra-window.open{display:flex;animation:chatPop .22s ease-out}
+.terra-chat-head{padding:12px 14px;background:linear-gradient(110deg,#183d62,#342451);display:flex;align-items:center;gap:10px;border-bottom:1px solid #ffffff22}
+.terra-chat-head .terra-mini{flex:none}
+.terra-chat-title{flex:1;font-weight:900;color:#eaffff}
+.terra-chat-title small{display:block;color:#a8c9dd;font-size:.72rem;font-weight:500}
+.terra-close{border:0;background:#ffffff18;color:white;border-radius:10px;padding:7px 10px}
+.terra-chat-body{flex:1;overflow-y:auto;padding:13px;display:flex;flex-direction:column;gap:10px}
+.terra-msg{max-width:88%;padding:10px 12px;border-radius:15px;line-height:1.85;font-size:.86rem;white-space:pre-wrap;overflow-wrap:anywhere}
+.terra-msg.bot{align-self:flex-start;background:#e9fbff;color:#152746;border-bottom-right-radius:4px}
+.terra-msg.user{align-self:flex-end;background:#285c79;color:white;border-bottom-left-radius:4px}
+.terra-suggestions{display:flex;gap:6px;flex-wrap:wrap;padding:0 12px 10px}
+.terra-suggestions button{border:1px solid #62e8f566;background:#62e8f511;color:#c9faff;border-radius:18px;padding:6px 9px;font-size:.72rem}
+.terra-chat-form{display:flex;gap:7px;padding:10px;border-top:1px solid #ffffff22;background:#0b1530}
+.terra-chat-form input{min-width:0;flex:1;border:1px solid #ffffff30;background:#ffffff10;color:white;border-radius:12px;padding:11px;font:inherit;outline:none}
+.terra-chat-form input::placeholder{color:#aab8d2}
+.terra-chat-form button:disabled{opacity:.55;cursor:wait}.terra-chat-form button{border:0;border-radius:12px;background:linear-gradient(100deg,#5ee5ef,#a1a1ff);color:#081128;padding:0 14px;font-weight:900}
+.terra-follow{position:fixed;z-index:1001;left:0;top:0;width:54px;height:62px;pointer-events:none;opacity:0;transform:translate3d(-100px,-100px,0);transition:opacity .2s;filter:drop-shadow(0 7px 9px #0008)}
+.terra-follow.visible{opacity:1}
+.terra-follow .terra-mini{width:48px;height:48px;border-radius:17px}
+.terra-follow .terra-mini:before{left:10px;top:15px;width:6px;height:8px;box-shadow:17px 0 #17284d}
+.terra-follow .terra-mini:after{left:17px;top:29px;width:12px}
+.terra-follow .follow-star{position:absolute;right:-2px;top:-8px;color:#ffd36e;font-size:15px;animation:starTwinkle 1.6s infinite}
+@keyframes miniBob{50%{transform:translateY(-4px) rotate(3deg)}}
+@keyframes chatPop{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes starTwinkle{50%{opacity:.35;transform:scale(.7) rotate(25deg)}}
+@media(max-width:520px){.terra-follow{display:none}.terra-window{right:10px;bottom:74px}.terra-launcher{right:10px;bottom:10px}}
+@media(prefers-reduced-motion:reduce){.terra-mini,.follow-star,.terra-window.open{animation:none!important;transition:none!important}}
+
+</style></head>
+<body>
+<header><div class="brand">🪐 آکادمی تِرا | علوم نهم</div><div class="hud"><span class="chip">⭐ امتیاز <b id="xp">۰</b></span><span class="chip">🧪 مرحله <b id="stageNo">۰/۶</b></span></div></header>
+<main>
+<section id="home" class="screen active"><div class="hero"><div><span class="tag">بازی آموزشی داستانی · فصل زمین‌ساخت ورقه‌ای</span><h1>یاد بگیر، <em>آزمایش کن،</em> کشف کن!</h1><p class="lead">این‌جا قرار نیست فقط متن بخوانی! تو فرماندهٔ یک مأموریت علمی هستی. با ربات تِرا آزمایش می‌کنی، نتیجه‌ها را می‌بینی، درس را یاد می‌گیری و در پایان هر مرحله امتحان می‌دهی.</p><button class="btn" onclick="show('story')">ورود به دنیای تِرا 🚀</button></div><div class="art"><div class="orbit"></div><div class="globe"></div><div class="robot">🤖</div></div></div></section>
+<section id="story" class="screen"><div class="section-head"><small>پیام اضطراری</small><h2>🤖 تِرا به کمک تو نیاز دارد!</h2></div><div class="panel center"><div style="font-size:4rem">🤖</div><h2 style="color:var(--gold)">«فرمانده! زمین در حال تغییر است!»</h2><p class="muted">حسگرهای ایستگاه ما حرکت قاره‌ها، لرزش زمین و فعالیت آتشفشان‌ها را ثبت کرده‌اند. باید بفهمیم چه نیرویی سطح زمین را تغییر می‌دهد. شش آزمایشگاه در اختیار توست. در هر کدام اول بازی می‌کنی، بعد تِرا مثل یک معلم نتیجه را توضیح می‌دهد و در پایان یک آزمون کوتاه داری.</p><button class="btn" onclick="show('map')">دیدن نقشهٔ آزمایشگاه‌ها 🗺️</button></div></section>
+<section id="map" class="screen"><div class="section-head"><small>مرکز فرماندهی</small><h2>🗺️ نقشهٔ شش آزمایشگاه</h2><p class="muted">هر مرحله سه بخش دارد: بازی، تدریس و آزمون.</p></div><div class="panel"><div style="display:flex;justify-content:space-between;margin-bottom:8px"><b>پیشرفت یادگیری</b><span id="progressText">۰ از ۶</span></div><div class="bar"><span id="progress"></span></div></div><div id="missionGrid" class="mapgrid" style="margin-top:15px"></div></section>
+<section id="stage" class="screen"><div class="stagebar" id="stagebar"></div><div class="panel"><div class="mission-intro"><div class="bigico" id="stageIcon">🧩</div><div><h2 id="stageTitle">مرحله</h2><p id="stageDesc"></p></div></div><div id="playArea"></div><div id="teacherArea" style="display:none"></div><div id="quizArea" style="display:none"></div><div class="center" style="margin-top:16px"><button class="btn alt" onclick="show('map')">بازگشت به نقشه</button></div></div></section>
+<section id="finish" class="screen"><div class="section-head"><small>پایان مأموریت</small><h2>🏆 فرماندهٔ زمین‌شناس!</h2></div><div class="panel center"><div style="font-size:5rem">🏆🌍</div><h2 style="color:var(--gold)">همهٔ آزمایشگاه‌ها را فتح کردی!</h2><p class="muted">تو با بازی و آزمایش، شواهد جابه‌جایی قاره‌ها، لایه‌های زمین، مرز ورقه‌ها، کوه‌زایی، آتشفشان و زمین‌لرزه را یاد گرفتی.</p><div style="font-size:2rem;color:var(--gold);font-weight:900" id="finalXP">۰ امتیاز</div><button class="btn" onclick="resetAll()">شروع دوباره ↻</button></div></section>
+</main><footer class="foot">آکادمی تِرا · علم را با کشف کردن یاد بگیر ✨</footer><div class="toast" id="toast"></div>
+<script>
+const data=[
+{title:'معمای قاره‌های گمشده',icon:'🧩',desc:'باستان‌شناس شو و شواهد پانگه‌آ را پیدا کن.',game:`<div class="workarea"><h3>🎮 بازی: پروندهٔ قاره‌ها</h3><p class="muted">سه مدرک را برای دانشمند ایستگاه انتخاب کن. کدام‌ها نشان می‌دهند قاره‌های امروزی زمانی به هم متصل بوده‌اند؟</p><div class="choices" id="evChoices">${['فسیل‌های یکسان در قاره‌های دور از هم','جور درآمدن شکل بعضی سواحل','شباهت سنگ‌ها و رشته‌کوه‌ها در دو سوی اقیانوس','تغییر رنگ اقیانوس در شب'].map((x,i)=>`<button class="choice" onclick="toggleEvidence(this,${i})">🔎 ${x}</button>`).join('')}</div><div class="feedback" id="gameFeedback"></div><button class="btn" onclick="finishEvidence()">تحویل مدارک به تِرا 📂</button></div><div class="experiment"><h3>🔬 آزمایش شکل قاره‌ها</h3><p class="muted">قطعات را جابه‌جا کن و ببین چطور به هم نزدیک می‌شوند.</p><div class="controls"><button class="btn small" onclick="continent('apart')">قاره‌های جدا</button><button class="btn small" onclick="continent('together')">کنار هم مثل پانگه‌آ</button></div><div id="continents" style="font-size:2.7rem;text-align:center;padding:24px;background:#0a1735;border-radius:15px;letter-spacing:8px">🌎　🌍　🌏</div><p class="explain" id="continentText">قاره‌ها امروز از هم جدا هستند. دکمهٔ «کنار هم» را بزن و شکل را مقایسه کن.</p></div>`,lesson:`<div class="teacher"><div class="face">🤖</div><div><b style="color:var(--cyan)">تِرا می‌گوید:</b><p>آفرین، کارآگاه! دانشمندان از شباهت سواحل، فسیل‌ها و سنگ‌ها فهمیدند که قاره‌ها در گذشته جای دیگری بوده‌اند. ابرقارهٔ باستانی را پانگه‌آ می‌نامند.</p></div></div><div class="lesson-grid"><div class="lesson-card"><h4>فرضیهٔ وگنر</h4><p>آلفرد وگنر پیشنهاد کرد قاره‌ها زمانی به هم پیوسته بودند و بعد از هم جدا شدند. او شواهد زیادی گردآوری کرد، اما سازوکار دقیق حرکت قاره‌ها را نمی‌دانست.</p></div><div class="lesson-card"><h4>شواهد فسیلی</h4><p>پیدا شدن فسیل جانداران مشابه در قاره‌هایی که امروزه اقیانوس از هم جدا کرده، نشانه‌ای از ارتباط گذشتهٔ آن سرزمین‌هاست.</p></div><div class="lesson-card"><h4>شواهد سنگی</h4><p>برخی سنگ‌ها و رشته‌کوه‌ها در دو سوی اقیانوس از نظر سن و جنس شباهت دارند؛ انگار زمانی یک ساختار پیوسته بوده‌اند.</p></div><div class="lesson-card"><h4>از وگنر تا نظریهٔ امروز</h4><p>بعدها نظریهٔ زمین‌ساخت ورقه‌ای توضیح داد که قاره‌ها همراه ورقه‌های سنگ‌کره حرکت می‌کنند.</p></div></div>`,quiz:[['نام ابرقارهٔ باستانی چیست؟',['پانگه‌آ','اوراسیا','آفریقا'],0],['کدام مورد از شواهد جابه‌جایی قاره‌هاست؟',['رنگ آسمان','فسیل‌های مشابه در قاره‌های دور','جزر و مد روزانه'],1]]},
+{title:'سفر به درون زمین',icon:'🌎',desc:'لایه‌های زمین را کشف کن و ساختار آن را بساز.',game:`<div class="workarea"><h3>🎮 بازی: ساختار زمین را بساز</h3><p class="muted">لایه‌ها را از بیرون به سمت مرکز انتخاب کن. ترتیب درست را پیدا کن.</p><div class="choices">${['پوسته','گوشته','هسته'].map((x,i)=>`<button class="choice" onclick="layerPick(${i},this)">${['🟩','🟧','🟨'][i]} ${x}</button>`).join('')}</div><div class="feedback" id="gameFeedback">ترتیب انتخابی: ـ</div><button class="btn" onclick="finishLayers()">بررسی ساختار زمین</button></div><div class="experiment"><h3>🔬 آزمایش لایه‌های زمین</h3><div class="layers"><div class="layer l1">پوسته<small>نازک</small></div><div class="layer l2">گوشته<small>ضخیم</small></div><div class="layer l3">هسته<small>مرکزی</small></div></div><p class="explain">روی هر لایه بزن تا ویژگی آن را ببینی.</p><div class="controls"><button class="btn small" onclick="layerInfo('پوسته','پوسته بیرونی‌ترین و نسبتاً نازک‌ترین لایهٔ زمین است؛ قاره‌ها و کف اقیانوس‌ها روی آن قرار دارند.')">پوسته</button><button class="btn small" onclick="layerInfo('گوشته','گوشته زیر پوسته قرار دارد و بخش بزرگی از حجم زمین را می‌سازد. سنگ‌های آن در زمان بسیار طولانی آرام تغییر شکل می‌دهند.')">گوشته</button><button class="btn small" onclick="layerInfo('هسته','هسته مرکز زمین است و عمدتاً از آهن و نیکل تشکیل شده؛ بخش بیرونی مایع و بخش درونی جامد است.')">هسته</button></div><p class="explain" id="layerText">یک لایه را انتخاب کن.</p></div>`,lesson:`<div class="teacher"><div class="face">🤖</div><div><b style="color:var(--cyan)">تِرا درس را شروع می‌کند:</b><p>زمین از لایه‌هایی با ویژگی‌های متفاوت ساخته شده است. پوسته و بخش بالاییِ سخت گوشته با هم سنگ‌کره را می‌سازند. سنگ‌کره به ورقه‌های گوناگون تقسیم شده است.</p></div></div><div class="lesson-grid"><div class="lesson-card"><h4>پوسته</h4><p>لایهٔ بیرونی زمین است. پوستهٔ قاره‌ای معمولاً ضخیم‌تر از پوستهٔ اقیانوسی است.</p></div><div class="lesson-card"><h4>گوشته</h4><p>زیر پوسته قرار دارد. مواد آن جامدند، اما در زمان‌های زمین‌شناسی طولانی می‌توانند آرام جریان‌مانند تغییر شکل دهند.</p></div><div class="lesson-card"><h4>هستهٔ بیرونی</h4><p>بخش فلزی مایع درون زمین است. حرکت مواد آن در ایجاد میدان مغناطیسی زمین نقش دارد.</p></div><div class="lesson-card"><h4>هستهٔ درونی</h4><p>بخش مرکزی جامد زمین است که عمدتاً از آهن و نیکل تشکیل شده است.</p></div></div><div class="teacher"><div class="face">💡</div><p><b>نکتهٔ امتحانی:</b> سنگ‌کره = پوسته + بخش بالاییِ سخت گوشته. این سنگ‌کره به ورقه‌های بزرگ و کوچک تقسیم شده است.</p></div>`,quiz:[['سنگ‌کره از چه بخش‌هایی ساخته شده است؟',['پوسته و بخش بالایی سخت گوشته','گوشته و هسته','فقط پوسته'],0],['هستهٔ بیرونی چه حالتی دارد؟',['جامد','مایع','گازی'],1]]},
+{title:'کارگاه حرکت ورقه‌ها',icon:'🕹️',desc:'مرزهای ورقه‌ها را خودت حرکت بده و اثر آن‌ها را ببین.',game:`<div class="workarea"><h3>🎮 بازی: فرماندهٔ ورقه‌ها</h3><p class="muted">هر فرمان را بزن و حرکت ورقه‌ها را در برش زمین تماشا کن.</p><div class="controls"><button class="btn small" onclick="plateMode('converge')">همگرا ➡️⬅️</button><button class="btn small" onclick="plateMode('diverge')">واگرا ⬅️➡️</button><button class="btn small" onclick="plateMode('slide')">امتدادلغز ↕️</button><button class="btn small" onclick="plateMode('subduct')">فرورانش ⤵️</button></div><div class="earthcut" id="earthcut" data-mode="converge"><div class="magma"></div><div class="slab left"></div><div class="slab right"></div><div class="mountain">⛰️</div></div><p class="explain" id="plateText">حالت همگرا: دو ورقه به سمت هم می‌آیند.</p><div class="feedback" id="gameFeedback"></div><div class="choices">${['همگرا','واگرا','امتدادلغز'].map((x,i)=>`<button class="choice" onclick="plateAnswer(${i},this)">${x}</button>`).join('')}</div><button class="btn" onclick="finishPlate()">ثبت پاسخ آزمایش</button></div>`,lesson:`<div class="teacher"><div class="face">🤖</div><div><b style="color:var(--cyan)">تِرا توضیح می‌دهد:</b><p>ورقه‌های سنگ‌کره بسیار آهسته حرکت می‌کنند. در مرز ورقه‌ها سه نوع حرکت اصلی می‌بینیم: نزدیک شدن، دور شدن و لغزش در کنار هم.</p></div></div><div class="lesson-grid"><div class="lesson-card"><h4>مرز همگرا</h4><p>دو ورقه به هم نزدیک می‌شوند. برخورد قاره‌ها می‌تواند چین‌خوردگی و رشته‌کوه بسازد. در بعضی برخوردها ورقه‌ای به زیر ورقهٔ دیگر فرو می‌رود.</p></div><div class="lesson-card"><h4>مرز واگرا</h4><p>دو ورقه از هم دور می‌شوند. مواد داغ بالا می‌آیند و با سرد شدن پوستهٔ جدید می‌سازند؛ نمونهٔ آن پشته‌های میان‌اقیانوسی است.</p></div><div class="lesson-card"><h4>مرز امتدادلغز</h4><p>ورقه‌ها در کنار هم می‌لغزند. در این مرزها پوسته معمولاً نه ساخته و نه نابود می‌شود، اما زمین‌لرزه ممکن است رخ دهد.</p></div><div class="lesson-card"><h4>فرورانش</h4><p>در برخی مرزهای همگرا، ورقهٔ چگال‌تر به زیر ورقهٔ دیگر فرو می‌رود. این فرایند می‌تواند با گودال اقیانوسی، زمین‌لرزه و آتشفشان همراه باشد.</p></div></div>`,quiz:[['در مرز واگرا چه اتفاقی می‌افتد؟',['ورقه‌ها از هم دور می‌شوند','ورقه‌ها به هم می‌رسند','ورقه‌ها کنار هم می‌لغزند'],0],['در مرز امتدادلغز چه چیزی ممکن است رخ دهد؟',['ساخت پوستهٔ تازه در همه‌جا','زمین‌لرزه','تشکیل هسته'],1]]},
+{title:'کارخانهٔ کوه و آتشفشان',icon:'🌋',desc:'پدیده‌های زمین‌شناسی را بساز و ارتباطشان را کشف کن.',game:`<div class="workarea"><h3>🎮 بازی: کارخانهٔ زمین</h3><p class="muted">یکی از موقعیت‌ها را انتخاب کن و ببین چه پدیده‌ای می‌تواند شکل بگیرد.</p><div class="controls"><button class="btn small" onclick="factory('mountain')">برخورد قاره‌ها</button><button class="btn small" onclick="factory('volcano')">فرورانش</button><button class="btn small" onclick="factory('ridge')">دور شدن ورقه‌ها</button><button class="btn small" onclick="factory('trench')">خم شدن ورقه به پایین</button></div><div id="factoryVisual" style="font-size:4rem;text-align:center;padding:28px;background:#0b1735;border-radius:16px">🌍</div><p class="explain" id="factoryText">یک موقعیت را انتخاب کن تا نتیجه را ببینی.</p><div class="choices">${['رشته‌کوه','آتشفشان','پشتهٔ میان‌اقیانوسی','گودال اقیانوسی'].map((x,i)=>`<button class="choice" onclick="factoryPick(${i},this)">${x}</button>`).join('')}</div><button class="btn" onclick="finishFactory()">ثبت کشف</button><div class="feedback" id="gameFeedback"></div></div>`,lesson:`<div class="teacher"><div class="face">🤖</div><div><b style="color:var(--cyan)">تِرا می‌گوید:</b><p>حرکت ورقه‌ها شکل سطح زمین را تغییر می‌دهد. اما نوع پیامد به جنس ورقه‌ها، جهت حرکت و شرایط زمین‌شناسی بستگی دارد.</p></div></div><div class="lesson-grid"><div class="lesson-card"><h4>کوه‌زایی</h4><p>برخورد ورقه‌ها فشار ایجاد می‌کند. سنگ‌ها ممکن است چین بخورند یا گسل بخورند و در گذر زمان رشته‌کوه بسازند.</p></div><div class="lesson-card"><h4>آتشفشان</h4><p>در برخی مناطق، مواد مذاب درون زمین تشکیل می‌شود و می‌تواند از راه شکستگی‌ها به سطح برسد. آتشفشان‌ها در بعضی مرزهای ورقه‌ای فراوان‌اند.</p></div><div class="lesson-card"><h4>پشتهٔ میان‌اقیانوسی</h4><p>در مرزهای واگرا در کف اقیانوس، مواد داغ بالا می‌آیند، سرد می‌شوند و پوستهٔ اقیانوسی تازه می‌سازند.</p></div><div class="lesson-card"><h4>گودال اقیانوسی</h4><p>در بعضی مناطق فرورانش، خم شدن ورقه به سمت پایین می‌تواند گودال عمیق اقیانوسی ایجاد کند.</p></div></div>`,quiz:[['در مرز واگرای اقیانوسی چه چیزی ممکن است ساخته شود؟',['پشتهٔ میان‌اقیانوسی','هستهٔ درونی','فسیل تازه'],0],['در فرورانش کدام پدیده ممکن است ایجاد شود؟',['گودال اقیانوسی','فقط بیابان','هیچ تغییر زمین‌شناسی'],0]]},
+{title:'مرکز لرزه‌نگاری',icon:'📡',desc:'رد امواج را بخوان و با مفهوم گسل و کانون آشنا شو.',game:`<div class="workarea"><h3>🎮 بازی: رمزگشایی لرزه‌نگار</h3><p class="muted">دکمه را بزن تا دستگاه لرزش فرضی را ثبت کند. سپس جای کانون و گسل را روی شکل پیدا کن.</p><div class="center"><button class="btn pink" onclick="seismo()">شروع ثبت موج 🌐</button></div><svg viewBox="0 0 600 180" width="100%" style="margin-top:12px;background:#07142d;border-radius:14px"><path d="M0 90 H600" stroke="#ffffff22" stroke-width="1"/><path id="wave" d="M0 90 H600" fill="none" stroke="#62e8f5" stroke-width="4" stroke-linecap="round"/></svg><p class="explain" id="seismoText">هنوز موجی ثبت نشده است.</p><div class="choices">${['کانون زمین‌لرزه','مرکز سطحی','گسل','آتشفشان'].map((x,i)=>`<button class="choice" onclick="quakePick(${i},this)">${x}</button>`).join('')}</div><button class="btn" onclick="finishQuake()">ثبت پاسخ</button><div class="feedback" id="gameFeedback"></div></div>`,lesson:`<div class="teacher"><div class="face">🤖</div><div><b style="color:var(--cyan)">تِرا درس می‌دهد:</b><p>سنگ‌ها در اثر نیروها ممکن است تغییر شکل دهند. اگر تنش انباشته‌شده ناگهان آزاد شود و سنگ‌ها در امتداد شکستگی جابه‌جا شوند، انرژی به صورت امواج لرزه‌ای منتشر می‌شود.</p></div></div><div class="lesson-grid"><div class="lesson-card"><h4>گسل</h4><p>شکستگی‌ای در سنگ‌های زمین است که در امتداد آن جابه‌جایی رخ داده است.</p></div><div class="lesson-card"><h4>کانون زمین‌لرزه</h4><p>نقطه‌ای درون زمین است که گسیختگی و آزاد شدن انرژی از آن آغاز می‌شود.</p></div><div class="lesson-card"><h4>مرکز سطحی</h4><p>نقطه‌ای روی سطح زمین است که درست بالای کانون زمین‌لرزه قرار دارد.</p></div><div class="lesson-card"><h4>امواج لرزه‌ای</h4><p>انرژی زمین‌لرزه را منتقل می‌کنند و لرزه‌نگارها آن‌ها را ثبت می‌کنند.</p></div></div><div class="teacher"><div class="face">🛟</div><p><b>نکتهٔ ایمنی:</b> هنگام زمین‌لرزه در فضای بسته، خم شو، پناه بگیر و محکم نگه دار؛ از پنجره‌ها فاصله بگیر و دستورهای ایمنی بزرگ‌ترها و مسئولان را دنبال کن.</p></div>`,quiz:[['گسل چیست؟',['شکستگی همراه با جابه‌جایی سنگ‌ها','لایهٔ مرکزی زمین','نوعی فسیل'],0],['کانون زمین‌لرزه کجاست؟',['روی ابرها','نقطهٔ آغاز گسیختگی درون زمین','وسط اقیانوس همیشه'],1]]},
+{title:'آزمون فرماندهی نهایی',icon:'🏆',desc:'دانسته‌هایت را در چالش نهایی به کار ببر.',game:`<div class="workarea"><h3>🎮 بازی: اتاق کنترل زمین</h3><p class="muted">برای روشن شدن دستگاه نهایی، سه رمز علمی را پیدا کن.</p><div class="choices"><button class="choice" onclick="finalCode(0,this)">رمز ۱: پانگه‌آ نام یک ابرقارهٔ باستانی است.</button><button class="choice" onclick="finalCode(1,this)">رمز ۲: سنگ‌کره ورقه‌ورقه است.</button><button class="choice" onclick="finalCode(2,this)">رمز ۳: همهٔ مرزهای ورقه‌ای آتشفشان دارند.</button></div><div class="feedback" id="gameFeedback">سه گزاره را بررسی کن؛ یکی از آن‌ها نادرست است.</div><button class="btn" onclick="finishFinalGame()">باز کردن اتاق کنترل</button></div>`,lesson:`<div class="teacher"><div class="face">🤖</div><div><b style="color:var(--cyan)">جمع‌بندی تِرا:</b><p>تو همهٔ شواهد و پدیده‌ها را بررسی کردی. حالا ارتباط بین حرکت ورقه‌ها و تغییرات زمین را می‌دانی.</p></div></div><div class="lesson-grid"><div class="lesson-card"><h4>قاره‌ها</h4><p>شواهد فسیلی، سنگی و شکل سواحل از جابه‌جایی قاره‌ها پشتیبانی می‌کنند.</p></div><div class="lesson-card"><h4>ساختار زمین</h4><p>پوسته، گوشته و هسته لایه‌های اصلی زمین‌اند. پوسته و بخش بالایی سخت گوشته سنگ‌کره را می‌سازند.</p></div><div class="lesson-card"><h4>حرکت ورقه‌ها</h4><p>مرزها می‌توانند همگرا، واگرا یا امتدادلغز باشند؛ در بعضی مرزهای همگرا فرورانش رخ می‌دهد.</p></div><div class="lesson-card"><h4>پیامدها</h4><p>حرکت ورقه‌ها با زمین‌لرزه، آتشفشان، کوه‌زایی، پشته‌های اقیانوسی و گودال‌ها ارتباط دارد.</p></div></div>`,quiz:[['کدام جمله درست است؟',['همهٔ مرزها آتشفشان دارند','حرکت ورقه‌ها می‌تواند با زمین‌لرزه ارتباط داشته باشد','ورقه‌ها هر روز چند متر حرکت می‌کنند'],1],['کدام گزینه سه نوع مرز اصلی را درست نام می‌برد؟',['همگرا، واگرا، امتدادلغز','پوسته، گوشته، هسته','قاره‌ای، ابری، اقیانوسی'],0]]}
+];
+let done=JSON.parse(localStorage.getItem('terraAcademyDone')||'[]'),xp=Number(localStorage.getItem('terraAcademyXP')||0),current=0,phase='game',gameData={},qIndex=0,qScore=0;
+const fa=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
+function save(){localStorage.setItem('terraAcademyDone',JSON.stringify(done));localStorage.setItem('terraAcademyXP',xp)}
+function hud(){document.getElementById('xp').textContent=fa(xp);document.getElementById('stageNo').textContent=fa(done.length)+'/۶'}
+function show(id){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo({top:0,behavior:'smooth'});if(id==='map')renderMap()}
+function renderMap(){hud();document.getElementById('progressText').textContent=fa(done.length)+' از ۶';document.getElementById('progress').style.width=done.length/6*100+'%';document.getElementById('missionGrid').innerHTML=data.map((m,i)=>{let locked=i>0&&!done.includes(i-1),complete=done.includes(i);return `<article class="mission ${locked?'locked':''}"><div class="ico">${locked?'🔒':complete?'✅':m.icon}</div><h3>آزمایشگاه ${fa(i+1)}: ${m.title}</h3><p>${m.desc}</p><p style="color:var(--gold)">${complete?'✔ تکمیل شده':locked?'🔒 قفل است':'🎮 بازی + تدریس + آزمون'}</p><button class="btn ${complete?'alt':''}" ${locked?'disabled':''} onclick="startStage(${i})">${complete?'مرور مرحله':'ورود به آزمایشگاه'}</button></article>`}).join('')+(done.length===6?`<div class="panel center" style="grid-column:1/-1"><button class="btn" onclick="show('finish')">دریافت نشان فرمانده 🏆</button></div>`:'')}
+function startStage(i){if(i>0&&!done.includes(i-1))return;current=i;gameData={};phase='game';qIndex=0;qScore=0;document.getElementById('stageIcon').textContent=data[i].icon;document.getElementById('stageTitle').textContent=data[i].title;document.getElementById('stageDesc').textContent=data[i].desc;document.getElementById('playArea').style.display='block';document.getElementById('playArea').innerHTML=data[i].game;document.getElementById('teacherArea').style.display='none';document.getElementById('quizArea').style.display='none';drawPills();show('stage')}
+function drawPills(){let labels=['🎮 بازی و آزمایش','🧑‍🏫 تدریس تِرا','🧠 آزمون'];let idx={game:0,teach:1,quiz:2}[phase];document.getElementById('stagebar').innerHTML=labels.map((x,i)=>`<span class="stagepill ${i===idx?'active':i<idx?'done':''}">${x}</span>`).join('')}
+function nextPhase(){phase='teach';drawPills();document.getElementById('playArea').style.display='none';let a=document.getElementById('teacherArea');a.style.display='block';a.innerHTML=data[current].lesson+`<div class="center" style="margin-top:18px"><button class="btn" onclick="beginQuiz()">حالا از من امتحان بگیر! 🧠</button></div>`;window.scrollTo({top:0,behavior:'smooth'})}
+function beginQuiz(){phase='quiz';drawPills();document.getElementById('teacherArea').style.display='none';let a=document.getElementById('quizArea');a.style.display='block';renderQuiz();window.scrollTo({top:0,behavior:'smooth'})}
+function renderQuiz(){let q=data[current].quiz[qIndex],a=document.getElementById('quizArea');a.innerHTML=`<div class="workarea"><div style="display:flex;justify-content:space-between;color:var(--muted)"><span>سؤال ${fa(qIndex+1)} از ${fa(data[current].quiz.length)}</span><span>امتیاز این آزمون: ${fa(qScore)}</span></div><div class="bar"><span style="width:${qIndex/data[current].quiz.length*100}%"></span></div><p class="quizq">${q[0]}</p><div class="choices">${q[1].map((x,i)=>`<button class="choice" onclick="answerQuiz(${i},this)">${x}</button>`).join('')}</div><div class="quizresult" id="quizResult"></div><button class="btn" id="quizNext" style="display:none" onclick="nextQuiz()">ادامه ←</button></div>`}
+function answerQuiz(i,el){if(document.querySelector('#quizArea .choice[disabled]'))return;let q=data[current].quiz[qIndex];document.querySelectorAll('#quizArea .choice').forEach((b,j)=>{b.disabled=true;if(j===q[2])b.classList.add('good')});let r=document.getElementById('quizResult');if(i===q[2]){qScore++;r.textContent='آفرین! پاسخ درست است 🌟'}else{el.classList.add('bad');r.textContent='پاسخ درست مشخص شد. نکته را دوباره مرور کن!'}document.getElementById('quizNext').style.display='inline-block'}
+function nextQuiz(){qIndex++;if(qIndex<data[current].quiz.length){renderQuiz();return}let pass=qScore===data[current].quiz.length;let a=document.getElementById('quizArea');if(pass){if(!done.includes(current)){done.push(current);xp+=100;save()}hud();a.innerHTML=`<div class="workarea center"><div style="font-size:3.5rem">🌟</div><h2 style="color:var(--green)">آزمون را عالی گذراندی!</h2><p class="muted">هر دو پاسخ درست بود. مرحلهٔ بعد باز شد.</p><button class="btn" onclick="show('map')">بازگشت به نقشه 🗺️</button></div>`}else{a.innerHTML=`<div class="workarea center"><div style="font-size:3rem">📚</div><h2>یک بار دیگر تمرین کنیم!</h2><p class="muted">برای باز شدن مرحلهٔ بعد باید به همهٔ سؤال‌ها درست پاسخ بدهی. درس را مرور کن و دوباره امتحان بده.</p><button class="btn" onclick="beginQuiz()">تلاش دوباره</button><button class="btn alt" onclick="startStage(${current})">تکرار بازی و آموزش</button></div>`}}
+function toggleEvidence(el,i){el.classList.toggle('selected');gameData.evidence=Array.from(document.querySelectorAll('#evChoices .selected')).map(b=>Array.from(b.parentNode.children).indexOf(b))}
+function finishEvidence(){let s=gameData.evidence||[];if(s.length===3&&[0,1,2].every(x=>s.includes(x))){document.getElementById('gameFeedback').textContent='مدارک علمی کامل است! حالا نتیجهٔ آزمایش را بررسی کن.';setTimeout(nextPhase,700)}else document.getElementById('gameFeedback').textContent='همهٔ شواهد درست را انتخاب کن؛ گزینهٔ مربوط به رنگ آسمان مدرک نیست.'}
+function continent(k){let el=document.getElementById('continents');el.textContent=k==='together'?'🌍🌎🌏':'🌎　　 🌍　　 🌏';document.getElementById('continentText').textContent=k==='together'?'در این نمایش ساده، قاره‌ها کنار هم قرار گرفته‌اند تا ایدهٔ ابرقارهٔ پانگه‌آ را نشان دهند.':'قاره‌ها امروز از هم جدا هستند؛ شواهد زمین‌شناسی نشان می‌دهد موقعیت آن‌ها در گذشته متفاوت بوده است.'}
+function layerPick(i,el){let seq=gameData.layers||[];if(seq.length>=3)return;seq.push(i);gameData.layers=seq;el.classList.add('selected');document.getElementById('gameFeedback').textContent='ترتیب انتخابی: '+seq.map(x=>['پوسته','گوشته','هسته'][x]).join(' ← ')}
+function finishLayers(){if((gameData.layers||[]).join(',')==='0,1,2'){document.getElementById('gameFeedback').textContent='عالی! از بیرون به مرکز زمین را درست چیدی.';setTimeout(nextPhase,700)}else document.getElementById('gameFeedback').textContent='ترتیب درست از بیرون به درون: پوسته، گوشته، هسته است. دوباره مرحله را شروع کن.'}
+function layerInfo(t,s){document.getElementById('layerText').textContent=t+' — '+s}
+const plateModes={converge:'دو ورقه به هم نزدیک می‌شوند. برخورد می‌تواند چین‌خوردگی، کوه‌زایی یا فرورانش ایجاد کند.',diverge:'دو ورقه از هم دور می‌شوند. مواد داغ بالا می‌آیند و ممکن است پوستهٔ جدید بسازند.',slide:'دو ورقه در کنار هم می‌لغزند. در این مرزها زمین‌لرزه ممکن است رخ دهد.',subduct:'در این مدل ساده، یک ورقه به زیر ورقهٔ دیگر فرو می‌رود؛ این فرایند فرورانش نام دارد.'};
+function plateMode(k){document.getElementById('earthcut').dataset.mode=k;document.getElementById('plateText').textContent=plateModes[k];gameData.mode=k}
+function plateAnswer(i,el){document.querySelectorAll('#playArea .choice').forEach(b=>b.classList.remove('selected'));el.classList.add('selected');gameData.plateAnswer=i}
+function finishPlate(){let correct={converge:0,diverge:1,slide:2,subduct:0};if(gameData.mode===undefined){document.getElementById('gameFeedback').textContent='اول یک حرکت را آزمایش کن.';return}if(gameData.plateAnswer===correct[gameData.mode]){document.getElementById('gameFeedback').textContent='درست تشخیص دادی!';setTimeout(nextPhase,700)}else document.getElementById('gameFeedback').textContent='به جهت حرکت نگاه کن و نام مرز را دوباره انتخاب کن.'}
+function factory(k){let d={mountain:['⛰️⛰️','برخورد قاره‌ها می‌تواند سنگ‌ها را چین دهد و در گذر زمان رشته‌کوه بسازد.'],volcano:['🌋','در بعضی مناطق فرورانش، ذوب بخشی سنگ‌ها و بالا آمدن مواد مذاب می‌تواند با آتشفشان همراه باشد.'],ridge:['🌊〰️','در مرز واگرا در کف اقیانوس، پوستهٔ تازه و پشتهٔ میان‌اقیانوسی شکل می‌گیرد.'],trench:['🌊⬇️','خم شدن ورقهٔ فرورونده می‌تواند گودال عمیق اقیانوسی ایجاد کند.']};document.getElementById('factoryVisual').textContent=d[k][0];document.getElementById('factoryText').textContent=d[k][1];gameData.factory=k}
+function factoryPick(i,el){document.querySelectorAll('#playArea .choice').forEach(b=>b.classList.remove('selected'));el.classList.add('selected');gameData.factoryAnswer=i}
+function finishFactory(){let correct={mountain:0,volcano:1,ridge:2,trench:3};if(gameData.factory===undefined){document.getElementById('gameFeedback').textContent='اول یکی از موقعیت‌ها را انتخاب کن.';return}if(gameData.factoryAnswer===correct[gameData.factory]){document.getElementById('gameFeedback').textContent='کشف درست بود!';setTimeout(nextPhase,700)}else document.getElementById('gameFeedback').textContent='به توضیح آزمایش دقت کن و پدیدهٔ مناسب را انتخاب کن.'}
+function seismo(){let path=document.getElementById('wave');let pts='M0 90 ';for(let x=0;x<=600;x+=6){let amp=x<130?2:Math.sin(x*.17)*Math.exp(-(x-130)/250)*45;pts+=`L${x} ${90+amp} `}path.setAttribute('d',pts);document.getElementById('seismoText').textContent='لرزه‌نگار موج‌هایی را ثبت کرد؛ موج‌ها انرژی آزادشده در زمین را منتقل می‌کنند.';gameData.seismo=true}
+function quakePick(i,el){document.querySelectorAll('#playArea .choice').forEach(b=>b.classList.remove('selected'));el.classList.add('selected');gameData.quake=i}
+function finishQuake(){if(!gameData.seismo){document.getElementById('gameFeedback').textContent='اول دستگاه لرزه‌نگار را روشن کن.';return}if(gameData.quake===0){document.getElementById('gameFeedback').textContent='درست است! کانون نقطهٔ آغاز گسیختگی درون زمین است.';setTimeout(nextPhase,700)}else document.getElementById('gameFeedback').textContent='کانون زمین‌لرزه درون زمین و محل آغاز گسیختگی است.'}
+function finalCode(i,el){el.classList.toggle('selected');gameData.codes=Array.from(document.querySelectorAll('#playArea .choice.selected')).map(b=>Array.from(b.parentNode.children).indexOf(b))}
+function finishFinalGame(){let s=gameData.codes||[];if(s.length===3&&s.includes(2)){document.getElementById('gameFeedback').textContent='آفرین! گزارهٔ سوم نادرست است؛ همهٔ مرزهای ورقه‌ای آتشفشان ندارند.';setTimeout(nextPhase,700)}else document.getElementById('gameFeedback').textContent='سه گزاره را بررسی کن. فقط گزارهٔ سوم نادرست است.'}
+function resetAll(){done=[];xp=0;save();hud();show('map')}
+hud();renderMap();
+
+
+</script>
+<div class="terra-companion" id="terraCompanion" aria-live="polite">
+  <span class="terra-spark">✦</span>
+  <div class="terra-bubble" id="terraBubble">
+    <strong>تِرا:</strong> سلام فرمانده! من آماده‌ام با هم رازهای زمین را کشف کنیم! 🚀
+    <button type="button" onclick="terraSpeak(true)">یک حرف تازه بزن!</button>
+  </div>
+  <button class="terra-bot" type="button" aria-label="گفت‌وگو با ربات تِرا" onclick="terraBotClick()">
+    <span class="bot-antenna"></span>
+    <span class="bot-head"><span class="bot-eyes"><i></i><i></i></span><span class="bot-mouth"></span></span>
+    <span class="bot-body"><span class="bot-badge">✦</span></span>
+  </button>
+</div>
+
+
+<button class="terra-launcher" id="terraLauncher" type="button" onclick="terraToggleChat()">
+  <span class="terra-mini" aria-hidden="true"></span>
+  <span>گفت‌وگو با تِرا</span>
+</button>
+<div class="terra-window" id="terraWindow" role="dialog" aria-label="گفت‌وگو با ربات تِرا">
+  <div class="terra-chat-head">
+    <span class="terra-mini" aria-hidden="true"></span>
+    <div class="terra-chat-title">تِرا <small>همراه کوچولوی ماجراجویی تو ✨</small></div>
+    <button class="terra-close" type="button" onclick="terraToggleChat()">✕</button>
+  </div>
+  <div class="terra-chat-body" id="terraChatBody">
+    <div class="terra-msg bot">سلام فرمانده! من تِرا هستم 🤖 هر وقت خواستی روی دکمهٔ «گفت‌وگو با تِرا» بزن و با من حرف بزن. دربارهٔ زمین، ورقه‌ها، آتشفشان یا هر بخش از بازی سؤال کن!</div>
+  </div>
+  <div class="terra-suggestions">
+    <button type="button" onclick="terraQuick('پانگه‌آ چیست؟')">پانگه‌آ چیست؟</button>
+    <button type="button" onclick="terraQuick('لایه‌های زمین را توضیح بده')">لایه‌های زمین</button>
+    <button type="button" onclick="terraQuick('مرز ورقه‌ها چیست؟')">مرز ورقه‌ها</button>
+  </div>
+  <form class="terra-chat-form" onsubmit="terraSend(event)">
+    <input id="terraChatInput" type="text" maxlength="2000" autocomplete="off" placeholder="پیامت را برای تِرا بنویس..." aria-label="پیام برای تِرا">
+    <button type="submit">ارسال</button>
+  </form>
+</div>
+<div class="terra-follow" id="terraFollow" aria-hidden="true">
+  <span class="terra-mini"></span><span class="follow-star">✦</span>
+</div>
+
+<script>
+
+// حرکت نرم ربات کوچک دنبال نشانگر ماوس (در رایانه)
+(function(){
+  const bot = document.getElementById('terraFollow');
+  if (!bot || !window.matchMedia('(pointer:fine)').matches) return;
+  let targetX = window.innerWidth * .72, targetY = window.innerHeight * .65;
+  let x = targetX, y = targetY, shown = false;
+  window.addEventListener('mousemove', function(e){
+    targetX = Math.min(window.innerWidth - 65, Math.max(8, e.clientX + 24));
+    targetY = Math.min(window.innerHeight - 75, Math.max(8, e.clientY + 18));
+    if (!shown) { shown = true; bot.classList.add('visible'); }
+  }, {passive:true});
+  function animate(){
+    x += (targetX - x) * .11;
+    y += (targetY - y) * .11;
+    bot.style.transform = `translate3d(${x}px,${y}px,0)`;
+    requestAnimationFrame(animate);
+  }
+  animate();
+})();
+
+function terraToggleChat(){
+  const win = document.getElementById('terraWindow');
+  win.classList.toggle('open');
+  if(win.classList.contains('open')){
+    const input = document.getElementById('terraChatInput');
+    setTimeout(()=>input.focus(),100);
+    const body = document.getElementById('terraChatBody');
+    if(!body.dataset.greeted){
+      body.dataset.greeted='1';
+      setTimeout(()=>terraBotReply('خب فرمانده، امروز چه چیزی را می‌خواهی کشف کنیم؟ 🌍'),350);
+    }
+  }
+}
+function terraQuick(text){
+  document.getElementById('terraChatInput').value=text;
+  terraSend(new Event('submit',{cancelable:true}));
+}
+function terraAddMessage(text, who){
+  const body=document.getElementById('terraChatBody');
+  const msg=document.createElement('div');
+  msg.className='terra-msg '+who;
+  msg.textContent=text;
+  body.appendChild(msg);
+  body.scrollTop=body.scrollHeight;
+}
+function terraBotReply(text){
+  terraAddMessage(text,'bot');
+}
+const terraHistory = [];
+let terraBusy = false;
+
+async function terraSend(event){
+  if(event && event.preventDefault) event.preventDefault();
+  const input=document.getElementById('terraChatInput');
+  const text=input.value.trim();
+  if(!text || terraBusy) return;
+
+  terraAddMessage(text,'user');
+  input.value='';
+  terraHistory.push({role:'user', content:text});
+
+  terraBusy = true;
+  const sendButton = document.querySelector('.terra-chat-form button[type="submit"]');
+  if(sendButton){ sendButton.disabled = true; sendButton.textContent = '...'; }
+
+  const typing = document.createElement('div');
+  typing.className = 'terra-msg bot';
+  typing.textContent = 'تِرا دارد فکر می‌کند…';
+  typing.id = 'terraTyping';
+  const body = document.getElementById('terraChatBody');
+  body.appendChild(typing);
+  body.scrollTop = body.scrollHeight;
+
+  try {
+    const response = await fetch('/api/chat', {
+      method: 'POST',
+      headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({messages: terraHistory.slice(-16)})
+    });
+    const data = await response.json();
+    if(!response.ok) throw new Error(data.error || 'خطا در ارتباط با تِرا');
+    const answer = (data.reply || '').trim() || 'فعلاً پاسخی دریافت نکردم. دوباره امتحان کن.';
+    terraHistory.push({role:'assistant', content:answer});
+    terraBotReply(answer);
+  } catch(err) {
+    terraHistory.pop();
+    terraBotReply('ارتباط با مغز آنلاین تِرا برقرار نشد. کمی بعد دوباره امتحان کن. 🌱');
+    console.error(err);
+  } finally {
+    const pending = document.getElementById('terraTyping');
+    if(pending) pending.remove();
+    terraBusy = false;
+    if(sendButton){ sendButton.disabled = false; sendButton.textContent = 'ارسال'; }
+    input.focus();
+  }
+}
+
+</script>
+</body></html>
